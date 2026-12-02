@@ -27,7 +27,7 @@ try:
     matrices,df=backend.load_data()
 
     st.success(
-        f"Datasets loaded | Expression matrix: {df.shape[0]} genes × {df.shape[1]} samples"
+        f"Datasets loaded | Expression matrix: {df.shape[0]} samples × {df.shape[1]} genes"
     )
 
 except Exception as e:

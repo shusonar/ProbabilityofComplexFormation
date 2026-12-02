@@ -28,11 +28,17 @@ def load_data():
         for name,file in files.items()
     }
 
-    df=pd.read_csv(
-        os.path.join(DATA_DIR,"TPM_combined_pseudobulk.csv"),
-        index_col=0,
-        header=0
-    ).T
+    parts=[
+        pd.read_pickle(os.path.join(DATA_DIR,f"data_part{i}.pkl"))
+        for i in range(1,6)
+    ]
+
+    data=np.concatenate(parts,axis=0)
+
+    header=pd.read_pickle(os.path.join(DATA_DIR,"header.pkl"))
+    index=pd.read_pickle(os.path.join(DATA_DIR,"index.pkl"))
+
+    df=pd.DataFrame(data,columns=header,index=index).T
 
     return matrices,df
 
