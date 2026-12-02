@@ -43,7 +43,7 @@ def load_data():
     return matrices,df
 
 
-def run_analysis(strings,method,n_boot,geneset):
+def run_analysis(strings,method,geneset):
 
     matrices,df=load_data()
 
@@ -56,7 +56,7 @@ def run_analysis(strings,method,n_boot,geneset):
             matrices[geneset],
             pcf_list,
             method=method,
-            n_boot=int(n_boot),
+            n_boot=10,
             subset_size=None,
             ci=95,
             random_state=None

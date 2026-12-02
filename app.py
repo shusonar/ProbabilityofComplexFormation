@@ -61,14 +61,6 @@ with st.form("pcf_analysis_form"):
 
     with col2:
 
-        n_boot=st.number_input(
-            "Bootstrap iterations",
-            min_value=10,
-            max_value=1000,
-            value=10,
-            step=10
-        )
-
         geneset=st.selectbox(
             "Gene set",
             [
@@ -106,7 +98,6 @@ if submitted:
                 pcf_list,results,corr=backend.run_analysis(
                     strings=strings,
                     method=method,
-                    n_boot=int(n_boot),
                     geneset=geneset
                 )
 
@@ -118,7 +109,6 @@ if submitted:
                 "parameters":{
                     "strings":strings,
                     "method":method,
-                    "n_boot":int(n_boot),
                     "geneset":geneset
                 }
             }
