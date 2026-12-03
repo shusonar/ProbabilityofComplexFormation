@@ -51,7 +51,7 @@ with st.form("pcf_analysis_form"):
 
         strings=st.text_input(
             "Strings",
-            placeholder="GNB1,GNB2,GNG2"
+            placeholder="GNB1,GNG2"
         )
 
         method=st.selectbox(
