@@ -124,14 +124,14 @@ if output is not None:
     with st.expander("Analysis parameters"):
         st.json(output["parameters"])
 
-    st.subheader("PCF results")
+    st.subheader("Relative Abundance of Protein Complex (Log2PCF)")
 
     st.dataframe(
         output["pcf"],
         width="stretch"
     )
 
-    st.subheader("Correlation results")
+    st.subheader("Correlation Results")
 
     st.dataframe(
         output["results"],
