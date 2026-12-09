@@ -62,7 +62,7 @@ with st.form("PIKACHU_Analysis_Form"):
         )
 
     submitted=st.form_submit_button(
-        "Run PCF Analysis",
+        "Run PIKACHU",
         type="primary",
         width="stretch"
     )
