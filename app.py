@@ -19,7 +19,7 @@ if "analysis_results" not in st.session_state:
     st.session_state.analysis_results=None
 
 
-st.image("image.jpg", caption="Optional caption", width=400)
+st.image("image.jpg", caption="Optional caption", layout="wide")
 
 # Load shared datasets
 try:
