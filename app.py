@@ -5,7 +5,7 @@ import pandas as pd
 import uuid
 
 st.set_page_config(
-    page_title="PCF Analysis",
+    page_title="PIKACHU",
     page_icon="🧬",
     layout="wide"
 )
@@ -19,8 +19,8 @@ if "analysis_results" not in st.session_state:
     st.session_state.analysis_results=None
 
 
-st.title("🧬 PCF Correlation Analysis")
-st.caption("Multiuser PCF analysis platform")
+st.title("PIKACHU")
+st.caption("Probabilistic Inference for Kinetic Abundance of Protein Complexes using Hypergeometric Universe")
 
 # Load shared datasets
 try:
@@ -41,9 +41,9 @@ st.divider()
 # User inputs
 # --------------------------------
 
-st.header("Analysis parameters")
+st.header("Analysis Parameters")
 
-with st.form("pcf_analysis_form"):
+with st.form("PIKACHU_Analysis_Form"):
 
     col1,col2=st.columns(2)
 
@@ -55,7 +55,7 @@ with st.form("pcf_analysis_form"):
         )
 
         method=st.selectbox(
-            "Correlation method",
+            "Correlation Method",
             ["pearson","spearman"]
         )
 
@@ -92,7 +92,7 @@ if submitted:
         try:
 
             with st.spinner(
-                "Running your PCF analysis..."
+                "Running your PIKACHU"
             ):
 
                 pcf_list,results,corr=backend.run_analysis(
@@ -113,10 +113,10 @@ if submitted:
                 }
             }
 
-            st.success("Analysis completed successfully!")
+            st.success("Analysis Completed Successfully!")
 
         except Exception as e:
-            st.error(f"Analysis failed: {e}")
+            st.error(f"Analysis Failed: {e}")
 
 
 # --------------------------------
