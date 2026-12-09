@@ -30,14 +30,9 @@ except Exception as e:
     st.error(f"Dataset loading failed: {e}")
     st.stop()
 
-
-st.divider()
-
 # --------------------------------
 # User inputs
 # --------------------------------
-
-st.header("Analysis Parameters")
 
 with st.form("PIKACHU_Analysis_Form"):
 
@@ -48,16 +43,16 @@ with st.form("PIKACHU_Analysis_Form"):
 
     with col2:
         strings=st.text_input(
-            "Strings",
+            "Enter the Subunit Composition as Gene Symbols",
             placeholder="GNB1,GNG2"
         )
 
         method=st.selectbox(
-            "Correlation Method",
+            "Select Correlation Method",
             ["pearson","spearman"]
         )
         geneset=st.selectbox(
-            "Gene set",
+            "Select Gene set",
             [
                 "kegg",
                 "reactome",
