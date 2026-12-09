@@ -18,9 +18,6 @@ if "session_id" not in st.session_state:
 if "analysis_results" not in st.session_state:
     st.session_state.analysis_results=None
 
-
-st.image("image.jpg", caption="Optional caption", width="stretch")
-
 # Load shared datasets
 try:
     matrices,df=backend.load_data()
@@ -47,7 +44,9 @@ with st.form("PIKACHU_Analysis_Form"):
     col1,col2=st.columns(2)
 
     with col1:
+        st.image("image.jpg", width="stretch")
 
+    with col2:
         strings=st.text_input(
             "Strings",
             placeholder="GNB1,GNG2"
@@ -57,9 +56,6 @@ with st.form("PIKACHU_Analysis_Form"):
             "Correlation Method",
             ["pearson","spearman"]
         )
-
-    with col2:
-
         geneset=st.selectbox(
             "Gene set",
             [
