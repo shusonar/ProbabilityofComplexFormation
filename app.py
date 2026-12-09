@@ -19,8 +19,7 @@ if "analysis_results" not in st.session_state:
     st.session_state.analysis_results=None
 
 
-st.title("PIKACHU")
-st.caption("Probabilistic Inference for Kinetic Abundance of Protein Complexes using Hypergeometric Universe")
+st.image("image.jpeg", caption="Optional caption", width=400)
 
 # Load shared datasets
 try:
