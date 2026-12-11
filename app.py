@@ -36,12 +36,12 @@ except Exception as e:
 
 with st.form("PIKACHU_Analysis_Form"):
 
-    col1,col2=st.columns(2)
+    #col1,col2=st.columns(2)
 
-    with col1:
+    #with col1:
         #st.image("image.jpg", width="stretch")
 
-    with col2:
+    #with col2:
         strings=st.text_input(
             "Enter the Subunit Composition as Gene Symbols",
             placeholder="GNB1,GNG2"
