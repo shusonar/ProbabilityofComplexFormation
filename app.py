@@ -39,7 +39,7 @@ with st.form("PIKACHU_Analysis_Form"):
     col1,col2=st.columns(2)
 
     with col1:
-        st.image("image.jpg", width="stretch")
+        #st.image("image.jpg", width="stretch")
 
     with col2:
         strings=st.text_input(
